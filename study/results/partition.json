@@ -1,0 +1,22 @@
+{
+  "images": 5098,
+  "exact_duplicates": 56,
+  "phash_links": 351,
+  "embedding_links": 2748,
+  "groups": 4349,
+  "with_specimen_id": 0,
+  "largest_group": 222,
+  "source_sha256": "043e67c523ddadd6ebca5f4d585646938e09fc49a6b6d74a446a54fc584b7bae",
+  "train": [
+    1747,
+    1869
+  ],
+  "val": [
+    352,
+    423
+  ],
+  "test": [
+    314,
+    393
+  ]
+}

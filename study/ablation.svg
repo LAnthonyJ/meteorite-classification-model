@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 358" role="img">
+<title>Does texture help the encoder?</title><rect width="900" height="358" rx="22" fill="#FFF9EF"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#352038">
+<text x="36" y="47" font-size="27" fill="#352038" font-weight="700" text-anchor="start">Does texture help the encoder?</text>
+<text x="36" y="77" font-size="17" fill="#6C5963" font-weight="400" text-anchor="start">Mean meteorite F1 across three seeds   /   707 held-out training-pool photos</text>
+<text x="36" y="126" font-size="18" fill="#A23F2C" font-weight="700" text-anchor="start">A</text>
+<text x="76" y="126" font-size="18" fill="#352038" font-weight="400" text-anchor="start">Texture only</text>
+<path d="M286 120 H758" stroke="#EEDFD2" stroke-width="14" stroke-linecap="round"/>
+<path d="M286 120 H659.0423401187118" stroke="#A23F2C" stroke-width="14" stroke-linecap="round"/>
+<text x="865" y="126" font-size="19" fill="#352038" font-weight="700" text-anchor="end">0.7903</text>
+<text x="36" y="174" font-size="18" fill="#206860" font-weight="700" text-anchor="start">B</text>
+<text x="76" y="174" font-size="18" fill="#352038" font-weight="400" text-anchor="start">DINOv3</text>
+<path d="M286 168 H758" stroke="#EEDFD2" stroke-width="14" stroke-linecap="round"/>
+<path d="M286 168 H752.4185682241957" stroke="#206860" stroke-width="14" stroke-linecap="round"/>
+<text x="865" y="174" font-size="19" fill="#352038" font-weight="700" text-anchor="end">0.9882</text>
+<text x="36" y="222" font-size="18" fill="#A23F2C" font-weight="700" text-anchor="start">C</text>
+<text x="76" y="222" font-size="18" fill="#352038" font-weight="400" text-anchor="start">DINOv3 + texture</text>
+<path d="M286 216 H758" stroke="#EEDFD2" stroke-width="14" stroke-linecap="round"/>
+<path d="M286 216 H751.3675298544515" stroke="#A23F2C" stroke-width="14" stroke-linecap="round"/>
+<text x="865" y="222" font-size="19" fill="#352038" font-weight="700" text-anchor="end">0.9859</text>
+<text x="36" y="270" font-size="18" fill="#A23F2C" font-weight="700" text-anchor="start">D</text>
+<text x="76" y="270" font-size="18" fill="#352038" font-weight="400" text-anchor="start">Fusion + four views</text>
+<path d="M286 264 H758" stroke="#EEDFD2" stroke-width="14" stroke-linecap="round"/>
+<path d="M286 264 H750.3674859471247" stroke="#A23F2C" stroke-width="14" stroke-linecap="round"/>
+<text x="865" y="270" font-size="19" fill="#352038" font-weight="700" text-anchor="end">0.9838</text>
+<text x="286" y="300" font-size="15" fill="#6C5963" font-weight="400" text-anchor="start">0</text>
+<text x="758" y="300" font-size="15" fill="#6C5963" font-weight="400" text-anchor="end">1.0</text>
+<text x="36" y="334" font-size="18" fill="#352038" font-weight="600" text-anchor="start">C minus B   −0.0022    ·    Paired 95% interval   −0.0076 to +0.0032</text>
+</g></svg>

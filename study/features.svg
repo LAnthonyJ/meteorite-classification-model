@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 406" role="img">
+<title>What the camera sees</title><rect width="900" height="406" rx="22" fill="#FFF9EF"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#352038">
+<text x="36" y="47" font-size="27" fill="#352038" font-weight="700" text-anchor="start">What the camera sees</text>
+<text x="36" y="77" font-size="17" fill="#6C5963" font-weight="400" text-anchor="start">Training set only   /   Median and middle 50% of each measurement</text>
+<text x="36" y="157" font-size="18" fill="#352038" font-weight="600" text-anchor="start">Mean brightness</text>
+<path d="M286 143 H586" stroke="#F1E7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M444.2877652450161 143 H578.7433280570283" stroke="#A23F2C" stroke-width="6" stroke-linecap="round"/>
+<circle cx="522.6533467639277" cy="143" r="6" fill="#A23F2C"/>
+<text x="713" y="157" font-size="18" fill="#A23F2C" font-weight="600" text-anchor="end">139.2</text>
+<path d="M286 159 H586" stroke="#F1E7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M495.16416687882577 159 H586.0" stroke="#206860" stroke-width="6" stroke-linecap="round"/>
+<circle cx="539.1906886131435" cy="159" r="6" fill="#206860"/>
+<text x="856" y="157" font-size="18" fill="#206860" font-weight="600" text-anchor="end">148.9</text>
+<text x="36" y="219" font-size="18" fill="#352038" font-weight="600" text-anchor="start">Local variation · 15 px</text>
+<path d="M286 205 H586" stroke="#F1E7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M413.52653419238015 205 H532.9614628573579" stroke="#A23F2C" stroke-width="6" stroke-linecap="round"/>
+<circle cx="466.0402942839198" cy="205" r="6" fill="#A23F2C"/>
+<text x="713" y="219" font-size="18" fill="#A23F2C" font-weight="600" text-anchor="end">13.1</text>
+<path d="M286 221 H586" stroke="#F1E7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M487.92981053035453 221 H586.0" stroke="#206860" stroke-width="6" stroke-linecap="round"/>
+<circle cx="537.1353986734798" cy="221" r="6" fill="#206860"/>
+<text x="856" y="219" font-size="18" fill="#206860" font-weight="600" text-anchor="end">18.3</text>
+<text x="36" y="281" font-size="18" fill="#352038" font-weight="600" text-anchor="start">Global contrast</text>
+<path d="M286 267 H586" stroke="#F1E7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M415.8576577285519 267 H518.9756795011433" stroke="#A23F2C" stroke-width="6" stroke-linecap="round"/>
+<circle cx="460.24484333912085" cy="267" r="6" fill="#A23F2C"/>
+<text x="713" y="281" font-size="18" fill="#A23F2C" font-weight="600" text-anchor="end">42.5</text>
+<path d="M286 283 H586" stroke="#F1E7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M500.05965796066374 283 H586.0" stroke="#206860" stroke-width="6" stroke-linecap="round"/>
+<circle cx="541.5075578286188" cy="283" r="6" fill="#206860"/>
+<text x="856" y="281" font-size="18" fill="#206860" font-weight="600" text-anchor="end">62.3</text>
+<text x="36" y="343" font-size="18" fill="#352038" font-weight="600" text-anchor="start">Sobel magnitude</text>
+<path d="M286 329 H586" stroke="#F1E7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M419.6766156388246 329 H561.6801218982384" stroke="#A23F2C" stroke-width="6" stroke-linecap="round"/>
+<circle cx="483.0259525927567" cy="329" r="6" fill="#A23F2C"/>
+<text x="713" y="343" font-size="18" fill="#A23F2C" font-weight="600" text-anchor="end">45.0</text>
+<path d="M286 345 H586" stroke="#F1E7D9" stroke-width="3" stroke-linecap="round"/>
+<path d="M472.2421694763234 345 H586.0" stroke="#206860" stroke-width="6" stroke-linecap="round"/>
+<circle cx="520.0872280463382" cy="345" r="6" fill="#206860"/>
+<text x="856" y="343" font-size="18" fill="#206860" font-weight="600" text-anchor="end">53.5</text>
+<text x="713" y="113" font-size="16" fill="#A23F2C" font-weight="700" text-anchor="end">Rock</text>
+<text x="856" y="113" font-size="16" fill="#206860" font-weight="700" text-anchor="end">Meteorite</text>
+<text x="36" y="388" font-size="16" fill="#6C5963" font-weight="400" text-anchor="start">Each row has its own scale. Brightness provides context outside the 21 features.</text>
+</g></svg>

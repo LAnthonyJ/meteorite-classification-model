@@ -1,6 +1,6 @@
 """
 =============================================================================
-Final Training Pipeline — Best Score: 0.85 F1 (submission_blend_top86.csv)
+Final Training Pipeline — Final ensemble: 0.86046 F1 (submission_blend_top86.csv)
 =============================================================================
 Architecture: DINOv3-L(frozen) + 21-dim Texture → MLP(1045→512→2) + ConvNeXtV2 blend
 Training data: original 5098 + Dataset 2639 + pseudo-labels 194 = 7931 images
