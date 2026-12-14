@@ -2,6 +2,8 @@
 
 Researchers screening a collection of rock photos need a short list of possible meteorites for closer examination. Our five-person team built a photo classifier for that first pass. Definitive identification still requires physical analysis.
 
+[Model card and reproduction guide](MODEL_CARD.md) · [Screening workload](study/screening/README.md) · [Competition results](#competition-results)
+
 ![A meteorite and a terrestrial rock with similar dark grains.](docs/figures/specimens.jpg)
 
 ## Key results
@@ -40,6 +42,10 @@ I compared the same three seeds in each arm. Both paired confidence intervals in
 ![Training-only distributions of brightness, local variation, global contrast and Sobel magnitude.](study/features.svg)
 
 Median local variation was 18.3 for meteorites and 13.1 for other rocks. Lighting, backgrounds and scale cubes can all influence these measurements. Brightness is included as context. [Training quartiles](study/results/training_stats.json)
+
+### How many photos would go to a reviewer?
+
+I chose thresholds to find at least 99% of validation positives. On 707 holdout photos, recall was **97.20%** without texture and **97.54%** with it. Both sent about 55% of the photos to a reviewer. The paired recall interval included zero. [Inspect the thresholds, curves and uncertainty](study/screening/README.md)
 
 ## Error analysis
 

@@ -1,0 +1,11 @@
+# Python 3.13. GPU feature extraction in the original study.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+safetensors==0.8.0
+timm==1.0.26
+scikit-learn==1.7.2
+numpy==2.3.3
+scipy==1.16.3
+pillow==11.3.0
+opencv-python-headless==4.13.0.92

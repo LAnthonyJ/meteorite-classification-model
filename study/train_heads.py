@@ -24,6 +24,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("work", type=Path)
     p.add_argument("out", type=Path)
+    p.add_argument("--export-heads",action="store_true",help="Keep local checkpoints and validation scores for the screening study.")
     args=p.parse_args()
     args.out.mkdir(exist_ok=True,parents=True)
     data=np.load(args.work/"features.npz")
@@ -88,6 +89,13 @@ def main():
                 models["D",seed]=model
             print(arm,seed,round(best,4),flush=True)
     (args.out/"decisions.json").write_text(json.dumps(locked,indent=2)+"\n")
+    if getattr(args,"export_heads",False):
+        scaler=RobustScaler().fit(raw[tr])
+        probs={f"{a}-{s}":predict(models[a,s],a,va) for a in "BC" for s in SEEDS}
+        np.savez(args.out/"validation.npz",ix=va,center=scaler.center_,scale=scaler.scale_,**probs)
+        for seed in SEEDS:
+            for arm in "BC":
+                torch.save(models[arm,seed].state_dict(),args.out/f"{arm}-{seed}.pt")
     scores={f"{a}-{s}":predict(models[a,s],a,te) for a in "ABCD" for s in SEEDS}
     with (args.out/"holdout.tsv").open("w",newline="",encoding="utf8") as f:
         writer=csv.writer(f,delimiter="\t",lineterminator="\n")
