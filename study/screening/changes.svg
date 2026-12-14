@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 448" role="img"><title>How often does a decision change?</title>
+<rect width="940" height="448" rx="20" fill="#fff9ef"/><g font-family="Segoe UI, Arial, sans-serif">
+<text x="34" y="47" fill="#352038" font-size="27" font-weight="700" text-anchor="start">How often does a decision change?</text>
+<text x="34" y="78" fill="#685868" font-size="17" font-weight="400" text-anchor="start">100 sampled photos  /  Average switches per 100 compared with the same unmodified photo</text>
+<path d="M578.0,112.0 L602.0,112.0" stroke="#14675E" stroke-width="4"/>
+<text x="610" y="117" fill="#14675E" font-size="16" font-weight="600" text-anchor="start">DINOv3</text>
+<path d="M723.0,112.0 L747.0,112.0" stroke="#A23F2C" stroke-width="4"/>
+<text x="755" y="117" fill="#A23F2C" font-size="16" font-weight="600" text-anchor="start">DINOv3 + texture</text>
+<text x="35" y="169" fill="#352038" font-size="18" font-weight="600" text-anchor="start">Center patch</text>
+<path d="M240.0,157.0 L805.0,157.0" stroke="#eee5d9" stroke-width="11"/>
+<path d="M240.0,157.0 L427.0,157.0" stroke="#14675E" stroke-width="11"/>
+<text x="885" y="163" fill="#14675E" font-size="17" font-weight="600" text-anchor="end">0.33</text>
+<path d="M240.0,179.0 L805.0,179.0" stroke="#eee5d9" stroke-width="11"/>
+<path d="M240.0,179.0 L801.0,179.0" stroke="#A23F2C" stroke-width="11"/>
+<text x="885" y="185" fill="#A23F2C" font-size="17" font-weight="600" text-anchor="end">1.00</text>
+<text x="35" y="234" fill="#352038" font-size="18" font-weight="600" text-anchor="start">Edge patch</text>
+<path d="M240.0,222.0 L805.0,222.0" stroke="#eee5d9" stroke-width="11"/>
+<path d="M240.0,222.0 L427.0,222.0" stroke="#14675E" stroke-width="11"/>
+<text x="885" y="228" fill="#14675E" font-size="17" font-weight="600" text-anchor="end">0.33</text>
+<path d="M240.0,244.0 L805.0,244.0" stroke="#eee5d9" stroke-width="11"/>
+<path d="M240.0,244.0 L240.0,244.0" stroke="#A23F2C" stroke-width="11"/>
+<text x="885" y="250" fill="#A23F2C" font-size="17" font-weight="600" text-anchor="end">0.00</text>
+<text x="35" y="299" fill="#352038" font-size="18" font-weight="600" text-anchor="start">Brightness −20%</text>
+<path d="M240.0,287.0 L805.0,287.0" stroke="#eee5d9" stroke-width="11"/>
+<path d="M240.0,287.0 L240.0,287.0" stroke="#14675E" stroke-width="11"/>
+<text x="885" y="293" fill="#14675E" font-size="17" font-weight="600" text-anchor="end">0.00</text>
+<path d="M240.0,309.0 L805.0,309.0" stroke="#eee5d9" stroke-width="11"/>
+<path d="M240.0,309.0 L240.0,309.0" stroke="#A23F2C" stroke-width="11"/>
+<text x="885" y="315" fill="#A23F2C" font-size="17" font-weight="600" text-anchor="end">0.00</text>
+<text x="35" y="364" fill="#352038" font-size="18" font-weight="600" text-anchor="start">Brightness +20%</text>
+<path d="M240.0,352.0 L805.0,352.0" stroke="#eee5d9" stroke-width="11"/>
+<path d="M240.0,352.0 L614.0,352.0" stroke="#14675E" stroke-width="11"/>
+<text x="885" y="358" fill="#14675E" font-size="17" font-weight="600" text-anchor="end">0.67</text>
+<path d="M240.0,374.0 L805.0,374.0" stroke="#eee5d9" stroke-width="11"/>
+<path d="M240.0,374.0 L427.0,374.0" stroke="#A23F2C" stroke-width="11"/>
+<text x="885" y="380" fill="#A23F2C" font-size="17" font-weight="600" text-anchor="end">0.33</text>
+<text x="35" y="423" fill="#685868" font-size="16" font-weight="400" text-anchor="start">Both patches cover 6.25% of the central square, up to pixel rounding. Neither isolates the specimen.</text>
+</g></svg>

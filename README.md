@@ -1,5 +1,7 @@
 # Meteorite Classification Model
 
+[![Reproduce results](https://github.com/LAnthonyJ/meteorite-classification-model/actions/workflows/replay.yml/badge.svg?branch=master)](https://github.com/LAnthonyJ/meteorite-classification-model/actions/workflows/replay.yml)
+
 Researchers screening a collection of rock photos need a short list of possible meteorites for closer examination. Our five-person team built a photo classifier for that first pass. Definitive identification still requires physical analysis.
 
 [Model card and reproduction guide](MODEL_CARD.md) · [Screening workload](study/screening/README.md) · [Competition results](#competition-results)
@@ -46,6 +48,8 @@ Median local variation was 18.3 for meteorites and 13.1 for other rocks. Lightin
 ### How many photos would go to a reviewer?
 
 I chose thresholds to find at least 99% of validation positives. On 707 holdout photos, recall was **97.20%** without texture and **97.54%** with it. Both sent about 55% of the photos to a reviewer. The paired recall interval included zero. [Inspect the thresholds, curves and uncertainty](study/screening/README.md)
+
+In a separate 100-photo sensitivity check, only two images changed a decision after local occlusion or a 20% brightness shift. Both were meteorites. I lacked verified specimen masks, so these checks cannot rule out background effects. [See all changes](study/screening/README.md#how-stable-are-the-screening-decisions)
 
 ## Error analysis
 
